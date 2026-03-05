@@ -1,0 +1,14 @@
+{
+  "name": "@asthrya/mobile",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "expo start",
+    "build": "echo 'Mobile builds via EAS'",
+    "lint": "echo 'Lint not configured yet'",
+    "test": "echo 'Tests not configured yet'"
+  },
+  "dependencies": {
+    "@asthrya/shared": "workspace:*"
+  }
+}
