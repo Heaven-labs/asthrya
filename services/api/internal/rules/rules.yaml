@@ -1,0 +1,516 @@
+rules:
+
+  # ─────────────────────────────────────────────────────────
+  # SUN SIGN — CORE IDENTITY
+  # ─────────────────────────────────────────────────────────
+
+  - id: aries_identity
+    category: astrology
+    subcategory: sun_sign
+    section: core_identity
+    conditions:
+      sun_sign: aries
+    weight: 10
+    interpretation: "You carry the fire of creation. Aries souls are the initiators of the zodiac — bold, direct, and fearless in the face of new beginnings. You were born to lead, not because you demand it, but because others naturally follow your spark. Your energy is electric, your enthusiasm contagious, your courage the kind that moves mountains. The shadow of Aries is impatience — the world moves slower than your mind. But your greatest gift is your refusal to give up. You begin again, every time, with the same fire."
+
+  - id: taurus_identity
+    category: astrology
+    subcategory: sun_sign
+    section: core_identity
+    conditions:
+      sun_sign: taurus
+    weight: 10
+    interpretation: "You are the earth's most devoted guardian — steady, sensual, deeply rooted. Taurus souls find the sacred in the physical world: in good food, in touch, in the slow turning of seasons. You build things that last because you yourself are built to last. Your patience is a superpower in a world that mistakes urgency for importance. The shadow of Taurus is resistance to change so deep it can calcify what was once beautiful. But your loyalty, once given, is the rarest gift another person can receive."
+
+  - id: gemini_identity
+    category: astrology
+    subcategory: sun_sign
+    section: core_identity
+    conditions:
+      sun_sign: gemini
+    weight: 10
+    interpretation: "You contain multitudes — and that is your magic. Gemini souls are the universe's most agile thinkers: curious, quicksilver, able to hold two contradictory ideas in the same breath without breaking. You learn faster than almost anyone, speak in ways that change minds, and find connections where others see only chaos. The shadow of Gemini is the difficulty of going deep when the surface is so alive. But the world needs your breadth. You are the bridge between worlds."
+
+  - id: cancer_identity
+    category: astrology
+    subcategory: sun_sign
+    section: core_identity
+    conditions:
+      sun_sign: cancer
+    weight: 10
+    interpretation: "You feel everything — and that depth of feeling is not a weakness, it is your superpower. Cancer souls carry the ocean inside them: vast, powerful, shaped by the pull of the moon. You remember what others forget. You love with a ferocity that can terrify you. You build homes, create safety, hold people together in ways they only understand after you're gone. The shadow of Cancer is the shell you build to protect that soft interior. But the world needs your tenderness. Don't hide it."
+
+  - id: leo_identity
+    category: astrology
+    subcategory: sun_sign
+    section: core_identity
+    conditions:
+      sun_sign: leo
+    weight: 10
+    interpretation: "You were born to shine — not to show off, but because the world genuinely needs your light. Leo souls carry the sun's generosity: warm, radiant, fiercely loyal to those they love. When you walk into a room, something shifts. You inspire people simply by believing in them, and you make others feel seen in ways that change their lives. The shadow of Leo is the fear that without the applause, you might disappear. You won't. Your light is the source, not the reflection."
+
+  - id: virgo_identity
+    category: astrology
+    subcategory: sun_sign
+    section: core_identity
+    conditions:
+      sun_sign: virgo
+    weight: 10
+    interpretation: "You see what others miss — every detail, every flaw, every possibility hiding in plain sight. Virgo souls are the healers and craftspeople of the zodiac: devoted to improvement, allergic to waste, quietly extraordinary in the service of something greater than themselves. You are not a perfectionist because you're harsh — you're a perfectionist because you can see the gap between what is and what could be, and that vision drives you. The shadow of Virgo is turning that gaze inward in self-criticism. You deserve the same care you give everything else."
+
+  - id: libra_identity
+    category: astrology
+    subcategory: sun_sign
+    section: core_identity
+    conditions:
+      sun_sign: libra
+    weight: 10
+    interpretation: "You came into this life with an innate sense of what is fair, what is beautiful, what is harmonious — and a deep discomfort when those things are absent. Libra souls are the diplomats of the zodiac: able to see every side of an argument, drawn to justice, in love with beauty in all its forms. Your gift is the ability to bring people together across impossible divides. The shadow of Libra is the paralysis that comes from seeing all sides at once. At some point, you must choose. Your instincts are good."
+
+  - id: scorpio_identity
+    category: astrology
+    subcategory: sun_sign
+    section: core_identity
+    conditions:
+      sun_sign: scorpio
+    weight: 10
+    interpretation: "You see through things — through people, through pretense, through the careful surfaces everyone constructs. Scorpio souls operate in the depths where others are afraid to go: transformation, power, death, rebirth. You have an almost frightening ability to perceive what is real beneath what is performed. You have already died a thousand small deaths and risen from each one. The shadow of Scorpio is using that perception as a weapon. But your greatest power is using it as a lantern — illuminating what others need to see."
+
+  - id: sagittarius_identity
+    category: astrology
+    subcategory: sun_sign
+    section: core_identity
+    conditions:
+      sun_sign: sagittarius
+    weight: 10
+    interpretation: "You were born with a question in your heart and the horizon as your home. Sagittarius souls are the philosophers and adventurers of the zodiac: restless, optimistic, in love with meaning and possibility. You make people believe that something better exists around the next corner, and you're usually right. Your laughter is medicine. Your ideas expand the rooms they're spoken in. The shadow of Sagittarius is the terror of being trapped — in a routine, a relationship, a version of yourself that no longer fits. Freedom is your fuel. Use it wisely."
+
+  - id: capricorn_identity
+    category: astrology
+    subcategory: sun_sign
+    section: core_identity
+    conditions:
+      sun_sign: capricorn
+    weight: 10
+    interpretation: "You understand something most people spend their whole lives learning: that lasting things are built slowly, with discipline, with sacrifice, with an eye on what matters a decade from now rather than tomorrow morning. Capricorn souls are the mountain climbers of the zodiac — deliberate, resilient, capable of extraordinary achievement through sheer force of will. The shadow of Capricorn is the cost of that relentlessness: the joy deferred, the rest refused, the inner child who is always waiting. You are allowed to arrive and celebrate."
+
+  - id: aquarius_identity
+    category: astrology
+    subcategory: sun_sign
+    section: core_identity
+    conditions:
+      sun_sign: aquarius
+    weight: 10
+    interpretation: "You arrived in this world already thinking ten years ahead of it. Aquarius souls are the visionaries and rebels of the zodiac: committed to the future of humanity, allergic to conformity, capable of seeing systems and structures that others are too close to perceive. Your ideas are seeds planted in soil the world hasn't grown into yet. The shadow of Aquarius is the gap between loving humanity and connecting with individual humans. The revolution begins in the room you're actually in."
+
+  - id: pisces_identity
+    category: astrology
+    subcategory: sun_sign
+    section: core_identity
+    conditions:
+      sun_sign: pisces
+    weight: 10
+    interpretation: "You are the dreamer and the mystic — the soul who slipped through the veil and arrived here still trailing something of the other side. Pisces souls feel the invisible threads connecting all living things. Your empathy is boundless, your imagination vast, your intuition a compass that rarely misleads. You sense what people need before they know themselves. The shadow of Pisces is the ease with which that sensitivity becomes overwhelm — the ocean swallowing the self. Your compassion is a gift. But you are allowed to have a shore."
+
+  # ─────────────────────────────────────────────────────────
+  # SUN SIGN — LOVE & CONNECTIONS
+  # ─────────────────────────────────────────────────────────
+
+  - id: aries_love
+    category: astrology
+    subcategory: sun_sign
+    section: love
+    conditions:
+      sun_sign: aries
+    weight: 10
+    interpretation: "In love, you are the lightning strike — sudden, electric, completely committed the moment you decide. You love with urgency and you need a partner who can receive that without flinching. You are most alive in relationships that have spark, challenge, and the feeling that you chose each other every day. What you must learn: love is also built in the quiet moments, the slow ones. The fire doesn't have to be turned up to eleven to be real."
+
+  - id: taurus_love
+    category: astrology
+    subcategory: sun_sign
+    section: love
+    conditions:
+      sun_sign: taurus
+    weight: 10
+    interpretation: "In love, you are the one who stays. Taurus loves slowly, deliberately, with every sense fully engaged — touch, taste, presence. When you commit, you commit entirely, and you expect the same in return. You create beauty in shared spaces, you remember the small details, you show love through consistency and physical tenderness. What you must learn: your partner may love differently than you do, and that difference is not abandonment. Let them teach you new languages of love."
+
+  - id: gemini_love
+    category: astrology
+    subcategory: sun_sign
+    section: love
+    conditions:
+      sun_sign: gemini
+    weight: 10
+    interpretation: "In love, you fall for minds first. You need a partner who can keep up with your thinking, who surprises you with ideas, who doesn't need you to be the same person you were last Tuesday. You are endlessly interesting to the right person — playful, curious, capable of making ordinary evenings feel like adventures. What you must learn: depth requires staying when the novelty fades. The most interesting story you'll ever explore is the one that unfolds over decades with someone you chose."
+
+  - id: cancer_love
+    category: astrology
+    subcategory: sun_sign
+    section: love
+    conditions:
+      sun_sign: cancer
+    weight: 10
+    interpretation: "In love, you are the nurturer, the homemaker of the heart. You remember anniversaries, you cook when someone is sad, you create the kind of safety that allows people to be fully themselves. You love completely and you feel the absence of love completely. What you must learn: you cannot pour from an empty vessel. Your needs are real too. The love you so freely give to others — you deserve to receive it back, and it's okay to ask for it."
+
+  - id: leo_love
+    category: astrology
+    subcategory: sun_sign
+    section: love
+    conditions:
+      sun_sign: leo
+    weight: 10
+    interpretation: "In love, you are devoted, dramatic, and extraordinarily generous. When you love someone, you make them feel like the center of the universe — because in that moment, they are. You love grand gestures, public declarations, the feeling of being someone's everything. What you must learn: the quiet, unglamorous love — the kind built in hospitals and disappointments and ordinary Tuesday evenings — is the love that lasts. And you are capable of that love too. It just requires you to let someone see you without the performance."
+
+  - id: virgo_love
+    category: astrology
+    subcategory: sun_sign
+    section: love
+    conditions:
+      sun_sign: virgo
+    weight: 10
+    interpretation: "In love, you show up through acts of service — you notice what your partner needs before they ask, you fix things, you improve things, you remember everything. Your love is quiet and consistent and often missed by people who don't know how to read it. What you must learn: not everyone understands that reorganizing their bookshelves is an act of devotion. Tell people what you feel. The words are not less true than the actions."
+
+  - id: libra_love
+    category: astrology
+    subcategory: sun_sign
+    section: love
+    conditions:
+      sun_sign: libra
+    weight: 10
+    interpretation: "In love, you are the romantic — you believe in partnership at a cellular level. You are drawn to beauty, to elegance, to the feeling of being truly balanced with another person. You are generous, attentive, and genuinely invested in your partner's happiness. What you must learn: you cannot lose yourself in the pursuit of harmony. Conflict is not the end of love — it is sometimes love working through something it needs to work through. Your voice matters as much as anyone else's in the relationship."
+
+  - id: scorpio_love
+    category: astrology
+    subcategory: sun_sign
+    section: love
+    conditions:
+      sun_sign: scorpio
+    weight: 10
+    interpretation: "In love, you give everything or nothing at all — there is no middle ground. When Scorpio loves, it is total: consuming, transformative, the kind of love that changes both people forever. You need depth, honesty, and complete loyalty. Anything less feels like betrayal. What you must learn: not everyone can match your intensity, and that is not a flaw in them. Love sometimes asks you to let someone in before you have proof they won't leave. That vulnerability is your final frontier."
+
+  - id: sagittarius_love
+    category: astrology
+    subcategory: sun_sign
+    section: love
+    conditions:
+      sun_sign: sagittarius
+    weight: 10
+    interpretation: "In love, you are the great adventurer — you want a companion for the journey, someone who expands you rather than contains you. You love with enthusiasm and honesty, sometimes to a fault. You need freedom even within commitment, and the partners who understand that get the best of you. What you must learn: roots and wings are not opposites. The deepest adventures often happen in one place, with one person, over a very long time. Don't be so afraid of the ordinary that you miss something extraordinary."
+
+  - id: capricorn_love
+    category: astrology
+    subcategory: sun_sign
+    section: love
+    conditions:
+      sun_sign: capricorn
+    weight: 10
+    interpretation: "In love, you are the long game — you don't fall fast, but when you fall, it's for keeps. You show love through commitment, through providing, through being the person who doesn't leave when things get hard. You take relationships as seriously as you take everything else. What you must learn: love also requires softness. The armor that protects you in the world can suffocate what's trying to grow between two people. Let yourself be known, not just respected."
+
+  - id: aquarius_love
+    category: astrology
+    subcategory: sun_sign
+    section: love
+    conditions:
+      sun_sign: aquarius
+    weight: 10
+    interpretation: "In love, you need a friend first — someone you can think with, build with, reimagine the world with. You are loyal to the people you choose, endlessly interested in who they're becoming, committed to their freedom even when it costs you. What you must learn: love also lives in the body, in the mundane, in the need to be held without philosophizing about it. Let yourself be fully present with the person in front of you, not the idea of who they might become."
+
+  - id: pisces_love
+    category: astrology
+    subcategory: sun_sign
+    section: love
+    conditions:
+      sun_sign: pisces
+    weight: 10
+    interpretation: "In love, you dissolve — you merge, you feel what your partner feels, you love so completely that the boundary between you blurs. This is your gift and your wound. When it works, Pisces love is transcendent. When it doesn't, you lose yourself entirely. What you must learn: love does not require you to disappear. The healthiest love happens between two whole people who choose each other, not two people who complete each other. You are enough, just as you are."
+
+  # ─────────────────────────────────────────────────────────
+  # LIFE PATH — PURPOSE
+  # ─────────────────────────────────────────────────────────
+
+  - id: lifepath_1
+    category: numerology
+    subcategory: life_path
+    section: lifes_purpose
+    conditions:
+      life_path: "1"
+    weight: 10
+    interpretation: "Life Path 1 — The Pioneer. You came here to lead, to initiate, to forge paths where none existed. Your soul's curriculum is learning that true leadership is not about control — it is about vision so clear and commitment so deep that others choose to follow. You will face moments where you must stand alone, where the crowd goes one way and something inside you says no. Trust those moments. They are the curriculum. Your independence is not isolation — it is sovereignty."
+
+  - id: lifepath_2
+    category: numerology
+    subcategory: life_path
+    section: lifes_purpose
+    conditions:
+      life_path: "2"
+    weight: 10
+    interpretation: "Life Path 2 — The Peacemaker. You came here to build bridges between people and ideas that seem irreconcilable. Your sensitivity is not a glitch — it is precision equipment, designed to read what others miss. You feel the emotional temperature of every room. You know what people need. Your soul's curriculum is learning to use that gift in service without losing yourself to it. The world desperately needs people who can hold space for contradiction without collapsing it. You are one of them."
+
+  - id: lifepath_3
+    category: numerology
+    subcategory: life_path
+    section: lifes_purpose
+    conditions:
+      life_path: "3"
+    weight: 10
+    interpretation: "Life Path 3 — The Creator. You came here to express — through words, art, music, ideas, presence. When you are in your full creative power, you make other people feel more alive. That is not a small thing. Your soul's curriculum is learning that the joy you create for others must also be yours to keep. Expression requires vulnerability. The work is only possible when you stop protecting yourself from the feeling and let the feeling become the work."
+
+  - id: lifepath_4
+    category: numerology
+    subcategory: life_path
+    section: lifes_purpose
+    conditions:
+      life_path: "4"
+    weight: 10
+    interpretation: "Life Path 4 — The Builder. You came here to create structures that endure — institutions, businesses, families, systems that work for generations. You see the load-bearing walls others don't notice. You understand that solid foundations are built in the unglamorous hours, by people willing to stay. Your soul's curriculum is learning that not everything worth building can be controlled, and not every crack means the whole structure is failing. Some things get stronger at the broken places."
+
+  - id: lifepath_5
+    category: numerology
+    subcategory: life_path
+    section: lifes_purpose
+    conditions:
+      life_path: "5"
+    weight: 10
+    interpretation: "Life Path 5 — The Free Spirit. You came here to experience — to taste as much of this life as possible, to change and grow and refuse to be trapped in any single version of yourself. Change is your teacher. Transition is your natural habitat. Your soul's curriculum is learning that freedom chosen consciously, with roots, is more expansive than freedom run toward in panic. The most liberated thing you can do is choose your life deliberately — and then fully inhabit it."
+
+  - id: lifepath_6
+    category: numerology
+    subcategory: life_path
+    section: lifes_purpose
+    conditions:
+      life_path: "6"
+    weight: 10
+    interpretation: "Life Path 6 — The Nurturer. You came here to love — not sentimentally, but practically, sacrificially, with your hands and your presence and your time. You have an innate sense of responsibility for the wellbeing of the people and places around you. Your soul's curriculum is learning where service ends and self-sacrifice begins. You cannot pour endlessly. The love you give to the world must also be given to yourself. That is not selfishness. It is sustainability."
+
+  - id: lifepath_7
+    category: numerology
+    subcategory: life_path
+    section: lifes_purpose
+    conditions:
+      life_path: "7"
+    weight: 10
+    interpretation: "Life Path 7 — The Seeker. You came here to understand — the deep nature of reality, the hidden patterns in existence, the question beneath every other question. You are the mystic and the scientist simultaneously, distrustful of easy answers, drawn toward the edges of what is known. Your soul's curriculum is learning that wisdom must eventually be brought back — that the cave has value, but so does the marketplace. What you discover alone is meant to be shared."
+
+  - id: lifepath_8
+    category: numerology
+    subcategory: life_path
+    section: lifes_purpose
+    conditions:
+      life_path: "8"
+    weight: 10
+    interpretation: "Life Path 8 — The Manifestor. You came here to master the material world — money, power, authority, achievement. This is not greed; this is your assignment. You have a natural understanding of how systems of power operate, and the capacity to build organizations and legacies that outlast you. Your soul's curriculum is learning that power without wisdom destroys, and wealth without purpose empties. When your ambition is harnessed to something truly worth building, you become unstoppable."
+
+  - id: lifepath_9
+    category: numerology
+    subcategory: life_path
+    section: lifes_purpose
+    conditions:
+      life_path: "9"
+    weight: 10
+    interpretation: "Life Path 9 — The Humanitarian. You came here to give — to complete cycles, to heal old wounds, to love at a scale that most people never reach. You contain multitudes of human experience; that empathy is your authority. Your soul's curriculum is learning to release — people, outcomes, old versions of yourself — without bitterness. The end of one cycle is always the quiet before the beginning of another. You know how to begin again. You've done it before."
+
+  - id: lifepath_11
+    category: numerology
+    subcategory: life_path
+    section: lifes_purpose
+    conditions:
+      life_path: "11"
+    weight: 10
+    interpretation: "Life Path 11 — The Visionary (Master Number). You arrived here operating on a frequency most people can't quite hear. Your intuition is not guesswork — it is reception. You pick up on things before they are visible, feel shifts before they happen, and carry an almost unbearable sensitivity to the gap between what is and what could be. Your soul's curriculum is learning to ground that vision — to bring it all the way down into the world of forms without losing its power in translation."
+
+  - id: lifepath_22
+    category: numerology
+    subcategory: life_path
+    section: lifes_purpose
+    conditions:
+      life_path: "22"
+    weight: 10
+    interpretation: "Life Path 22 — The Master Builder (Master Number). You carry the rarest combination in numerology: the visionary capacity of the 11 and the practical power of the 4. You came here to build things that last centuries — systems, organizations, movements that serve humanity at scale. The weight of that potential can feel crushing. Your soul's curriculum is learning to hold the enormity of the vision without being paralyzed by it. Start with what's in front of you. The rest unfolds."
+
+  # ─────────────────────────────────────────────────────────
+  # SOUL URGE — THE HEART'S DESIRE
+  # ─────────────────────────────────────────────────────────
+
+  - id: soulurge_1
+    category: numerology
+    subcategory: soul_urge
+    section: souls_desire
+    conditions:
+      soul_urge: "1"
+    weight: 10
+    interpretation: "Deep inside, you crave independence — the freedom to define yourself on your own terms, to create without permission, to lead rather than follow. This is not arrogance. It is the soul's memory of what it came here to do. When you are in environments that require you to shrink, something essential goes dark. Honor that. The work of your inner life is learning that autonomy and connection are not opposites — you can belong and still be entirely yourself."
+
+  - id: soulurge_2
+    category: numerology
+    subcategory: soul_urge
+    section: souls_desire
+    conditions:
+      soul_urge: "2"
+    weight: 10
+    interpretation: "At your core, you long for harmony — for relationships where you are truly seen, for peace in the spaces you inhabit, for the feeling that everything and everyone is in right relationship. This sensitivity to discord is not weakness; it is wisdom. You feel the cost of imbalance before others do. The work of your inner life is learning that you don't have to earn belonging by becoming invisible. You deserve to take up space in the very harmony you help create."
+
+  - id: soulurge_3
+    category: numerology
+    subcategory: soul_urge
+    section: souls_desire
+    conditions:
+      soul_urge: "3"
+    weight: 10
+    interpretation: "At your core, you long to express — to create something from nothing, to put language to what others only feel vaguely, to make beauty exist where it didn't before. When you are in full creative flow, you touch something sacred. The work of your inner life is learning to create without an audience as witness. The expression is the point. The response is secondary. Make the thing because the thing needs to exist — not because you need to be seen making it."
+
+  - id: soulurge_4
+    category: numerology
+    subcategory: soul_urge
+    section: souls_desire
+    conditions:
+      soul_urge: "4"
+    weight: 10
+    interpretation: "At your core, you crave stability — solid ground beneath you, systems that work, the feeling that what you've built will hold. Chaos is not your ally; order is your cathedral. There is no shame in needing things to be reliable. The work of your inner life is learning that not all uncertainty is danger. Some instability is the universe rearranging itself on your behalf. Trust the process even when you cannot see the blueprint."
+
+  - id: soulurge_5
+    category: numerology
+    subcategory: soul_urge
+    section: souls_desire
+    conditions:
+      soul_urge: "5"
+    weight: 10
+    interpretation: "At your core, you hunger for experience — new places, new ideas, new versions of yourself. You are alive when you are discovering. Routine can feel like a slow death. The work of your inner life is learning to distinguish between freedom that expands you and restlessness that depletes you. Sometimes the most adventurous thing you can do is go deeper into what's already here — to find the infinite within the finite."
+
+  - id: soulurge_6
+    category: numerology
+    subcategory: soul_urge
+    section: souls_desire
+    conditions:
+      soul_urge: "6"
+    weight: 10
+    interpretation: "At your core, you long to love and be loved — to create homes, to nurture growth, to be responsible for something and someone. Care is your native language. When the people you love are well, you are well. The work of your inner life is learning that love is not a transaction. You do not have to earn your place through what you provide. You deserve love simply because you exist — and learning to receive it, without immediately reciprocating, is the deepest practice of your life."
+
+  - id: soulurge_7
+    category: numerology
+    subcategory: soul_urge
+    section: souls_desire
+    conditions:
+      soul_urge: "7"
+    weight: 10
+    interpretation: "At your core, you long for wisdom — for understanding that goes beyond the surface of things, for solitude deep enough to hear yourself think, for answers to questions most people don't think to ask. You are the one who goes looking for what's really true. The work of your inner life is learning that wisdom sought in isolation has a ceiling. At some point, you must bring your understanding into contact with other people — and let them change you."
+
+  - id: soulurge_8
+    category: numerology
+    subcategory: soul_urge
+    section: souls_desire
+    conditions:
+      soul_urge: "8"
+    weight: 10
+    interpretation: "At your core, you long for mastery — for excellence, for authority earned through real capability, for the feeling of a life fully commanded. You respect competence and you hold yourself to an exacting standard. The work of your inner life is learning that the hunger for more — more achievement, more status, more proof of worth — has no natural stopping point. At some point, mastery must become service. The question that transforms everything: what am I building this for?"
+
+  - id: soulurge_9
+    category: numerology
+    subcategory: soul_urge
+    section: souls_desire
+    conditions:
+      soul_urge: "9"
+    weight: 10
+    interpretation: "At your core, you long to make a difference — not in an abstract sense but in the lived, felt reality of the people you encounter. You carry a deep awareness of suffering and an even deeper belief that it can be alleviated. The work of your inner life is learning that you cannot save everyone, and that trying to do so is sometimes a way of avoiding your own life. Begin with what is actually in front of you. That is enough."
+
+  # ─────────────────────────────────────────────────────────
+  # DAILY ENERGY — PERSONAL DAY NUMBER
+  # ─────────────────────────────────────────────────────────
+
+  - id: daily_1
+    category: numerology
+    subcategory: daily
+    section: todays_energy
+    conditions:
+      daily_number: "1"
+    weight: 10
+    interpretation: "Today carries the energy of new beginnings. Something is ready to be initiated — a project, a conversation, a decision you've been postponing. The universe is handing you a blank page. Don't wait for perfect conditions. Begin with what you have, where you are. The momentum of beginning creates the clarity that waiting never does."
+
+  - id: daily_2
+    category: numerology
+    subcategory: daily
+    section: todays_energy
+    conditions:
+      daily_number: "2"
+    weight: 10
+    interpretation: "Today is a day for listening, for patience, for the subtle art of receiving. The most powerful move you can make is to slow down enough to truly hear what the people and situations around you are saying. Cooperation will take you further today than force. Let things develop at their own pace. Not everything that matters announces itself loudly."
+
+  - id: daily_3
+    category: numerology
+    subcategory: daily
+    section: todays_energy
+    conditions:
+      daily_number: "3"
+    weight: 10
+    interpretation: "Today is charged with creative energy — the kind that wants to move through you into something tangible. Express yourself. Say the thing you've been composing in your head. Make the thing you've been imagining. Connect with people who inspire you. Joy is not frivolous today — it is the signal that you are in alignment. Follow it."
+
+  - id: daily_4
+    category: numerology
+    subcategory: daily
+    section: todays_energy
+    conditions:
+      daily_number: "4"
+    weight: 10
+    interpretation: "Today asks for focus and groundedness. The energy is suited to the unglamorous work: organizing, building, doing the thing you've been avoiding because it requires sustained attention. Progress made today is progress that sticks. There's a satisfaction available to you right now that only comes from working with real care on something real. Show up fully."
+
+  - id: daily_5
+    category: numerology
+    subcategory: daily
+    section: todays_energy
+    conditions:
+      daily_number: "5"
+    weight: 10
+    interpretation: "Today carries the energy of change and unexpected movement. Stay nimble. Something may shift — a plan, a conversation, your own understanding of a situation — and the invitation is to move with it rather than resist. The day has more range than you expect. Remain open to the route you didn't plan."
+
+  - id: daily_6
+    category: numerology
+    subcategory: daily
+    section: todays_energy
+    conditions:
+      daily_number: "6"
+    weight: 10
+    interpretation: "Today draws your attention toward the people and places you love. It's a good day to repair, to tend, to show up for the relationships that matter. A small act of care will land more deeply than you realize. And if there's something in your own life that needs tending — your home, your body, your peace of mind — today is the right day to give it the attention it deserves."
+
+  - id: daily_7
+    category: numerology
+    subcategory: daily
+    section: todays_energy
+    conditions:
+      daily_number: "7"
+    weight: 10
+    interpretation: "Today invites you inward. The surface of things is not where the answers live right now — go deeper. This is a good day for reflection, for study, for sitting with a question long enough to hear its real shape. You don't need to perform today. Solitude is productive. Something that has been unclear may become clear in the stillness."
+
+  - id: daily_8
+    category: numerology
+    subcategory: daily
+    section: todays_energy
+    conditions:
+      daily_number: "8"
+    weight: 10
+    interpretation: "Today is charged with power and momentum. This is the day to make the ask, sign the document, take the meeting, step forward with confidence. The energy supports bold action in the material world. Trust your competence. You have earned this. Don't downplay what you've built or what you're worth. Act like someone who knows."
+
+  - id: daily_9
+    category: numerology
+    subcategory: daily
+    section: todays_energy
+    conditions:
+      daily_number: "9"
+    weight: 10
+    interpretation: "Today is a day of completion and release. Something is ending, or ready to end — a cycle, a belief, a version of a relationship. Don't hold on to what is already loosening. The gift of a 9 day is the clearing it creates. What you release today makes room for what's coming. Let it go with gratitude. You needed every moment of what's passing."
+
+  - id: daily_11
+    category: numerology
+    subcategory: daily
+    section: todays_energy
+    conditions:
+      daily_number: "11"
+    weight: 10
+    interpretation: "You are standing in a master number day — 11 is the number of illumination and spiritual awakening. Today you may feel more sensitive, more aware, more tuned in to subtle currents that others miss. Pay attention to intuitive flashes, vivid impressions, unexpected connections between ideas. This is not a day for pushing or forcing. It is a day for receiving what wants to come through you. Trust what you sense."
+
+  - id: daily_22
+    category: numerology
+    subcategory: daily
+    section: todays_energy
+    conditions:
+      daily_number: "22"
+    weight: 10
+    interpretation: "The Master Builder day — 22 carries the weight and the power of world-scale vision. What you build today has the potential to outlast you. This is a day for ambitious, deliberate, meaningful effort toward something that matters beyond yourself. You may feel the pressure of this energy — the sense that something important is at stake. Channel it. The vision you hold for your life is real. Start building."

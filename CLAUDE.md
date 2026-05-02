@@ -1,5 +1,18 @@
 # Asthrya — The Mystical Spiritual Platform
 
+## How to Explain Things
+The user is learning app development, backend, and infra while building this project. Always explain concepts in the simplest possible terms — use analogies, plain language, and real-world comparisons. Explanations should be memorable enough that the user never forgets the concept after reading it once. Never assume prior knowledge of a concept. When introducing something new (a tool, pattern, command, or idea), explain the "why" before the "how".
+
+## How to Build + Teach
+Use this exact method for every feature:
+1. **Build the whole feature first** — backend + mobile, complete, in one shot. No stopping mid-feature to explain.
+2. **User runs it and sees it working** — working code on screen is the anchor for all learning.
+3. **Then break it down** — go through what was built, line by line or concept by concept, at whatever depth feels right. Use judgment — explain what matters, skip boilerplate.
+4. **User asks anything they didn't get** — no question is too basic.
+5. **Move to next feature.**
+
+The key insight: explaining code that already works in front of the user is 10x more effective than explaining it before they've seen it run. Build first, teach after. Use whatever teaching style — analogies, line-by-line, diagrams — that best fits the concept being explained.
+
 ## What Is This
 Asthrya is a mobile-first (React Native) + web (Next.js, Phase 2) platform that provides deeply personalized spiritual readings combining astrology, numerology, palmistry, tarot, compatibility, and daily cosmic guidance. Think Co-Star meets a full mystical universe — but with a richer, more cosmic aesthetic.
 

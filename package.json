@@ -1,8 +1,9 @@
 {
   "name": "asthrya",
   "private": true,
+  "packageManager": "pnpm@10.6.2",
   "scripts": {
-    "dev:mobile": "turbo dev --filter=@asthrya/mobile",
+    "dev:mobile": "pnpm --filter @asthrya/mobile run dev",
     "dev:all": "turbo dev",
     "build": "turbo build",
     "lint": "turbo lint",
